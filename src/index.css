@@ -14,7 +14,6 @@ html {
 
 /* =========================================
    HIDE SCROLLBAR
-   Does NOT change page alignment
 ========================================= */
 
 html,
@@ -39,10 +38,18 @@ body {
   overflow-x: hidden;
 }
 
+/* =========================================
+   IMAGES
+========================================= */
+
 img {
   display: block;
   max-width: 100%;
 }
+
+/* =========================================
+   FORMS / BUTTONS
+========================================= */
 
 button,
 input,
@@ -71,17 +78,39 @@ a {
   padding-right: 16px;
 }
 
+/* =========================================
+   TABLET
+========================================= */
+
 @media (min-width: 640px) {
   .container-custom {
+    max-width: 100%;
     padding-left: 24px;
     padding-right: 24px;
   }
 }
 
+/* =========================================
+   DESKTOP
+========================================= */
+
 @media (min-width: 1024px) {
   .container-custom {
-    padding-left: 32px;
-    padding-right: 32px;
+    max-width: 1440px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1536px) {
+  .container-custom {
+    max-width: 1600px;
+    padding-left: 48px;
+    padding-right: 48px;
   }
 }
 
@@ -95,13 +124,14 @@ a {
     #246337,
     #4f9148
   );
+
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 /* =========================================
-   FLOATING ANIMATIONS
+   FLOATING ANIMATION
 ========================================= */
 
 @keyframes floatSlow {
@@ -196,6 +226,10 @@ a {
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .float-slow,
   .float-small,
   .pulse-soft,
@@ -206,7 +240,7 @@ a {
 }
 
 /* =========================================
-   SELECTION
+   TEXT SELECTION
 ========================================= */
 
 ::selection {
